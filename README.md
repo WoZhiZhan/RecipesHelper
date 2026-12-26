@@ -1,5 +1,7 @@
 拼音搜索来自：https://github.com/promeG/TinyPinyin
 
+This mod is officially authorized to https://github.com/ZeroWarmth/StarSourceBlade-NeoForge for a ported version.
+
 # Recipe Helper
 
 An open-source Minecraft Forge mod for dynamically managing and generating crafting recipes at runtime.
